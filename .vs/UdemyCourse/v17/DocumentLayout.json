@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lovel\\source\\repos\\UdemyCourse\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F748E13-37ED-4A4F-BFFB-3988C7236537}|UdemyCourse.csproj|c:\\users\\lovel\\source\\repos\\udemycourse\\services\\intermediateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F748E13-37ED-4A4F-BFFB-3988C7236537}|UdemyCourse.csproj|solutionrelative:services\\intermediateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F748E13-37ED-4A4F-BFFB-3988C7236537}|UdemyCourse.csproj|c:\\users\\lovel\\source\\repos\\udemycourse\\database\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F748E13-37ED-4A4F-BFFB-3988C7236537}|UdemyCourse.csproj|solutionrelative:database\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F748E13-37ED-4A4F-BFFB-3988C7236537}|UdemyCourse.csproj|c:\\users\\lovel\\source\\repos\\udemycourse\\controllers\\intermediatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F748E13-37ED-4A4F-BFFB-3988C7236537}|UdemyCourse.csproj|solutionrelative:controllers\\intermediatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 269,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lovel\\source\\repos\\UdemyCourse\\Database\\MyDbContext.cs",
+              "RelativeDocumentMoniker": "Database\\MyDbContext.cs",
+              "ToolTip": "C:\\Users\\lovel\\source\\repos\\UdemyCourse\\Database\\MyDbContext.cs",
+              "RelativeToolTip": "Database\\MyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:54:10.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IntermediateService.cs",
+              "DocumentMoniker": "C:\\Users\\lovel\\source\\repos\\UdemyCourse\\Services\\IntermediateService.cs",
+              "RelativeDocumentMoniker": "Services\\IntermediateService.cs",
+              "ToolTip": "C:\\Users\\lovel\\source\\repos\\UdemyCourse\\Services\\IntermediateService.cs",
+              "RelativeToolTip": "Services\\IntermediateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:53:35.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IntermediateController.cs",
+              "DocumentMoniker": "C:\\Users\\lovel\\source\\repos\\UdemyCourse\\Controllers\\IntermediateController.cs",
+              "RelativeDocumentMoniker": "Controllers\\IntermediateController.cs",
+              "ToolTip": "C:\\Users\\lovel\\source\\repos\\UdemyCourse\\Controllers\\IntermediateController.cs",
+              "RelativeToolTip": "Controllers\\IntermediateController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:51:53.641Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
